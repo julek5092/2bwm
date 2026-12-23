@@ -19,7 +19,7 @@ static const uint8_t offsets[] = {0,0,0,28} /* leave room for the bottom bar */;
  *2)fixedcol         3)unkilcol
  *4)fixedunkilcol    5)outerbordercol
  *6)emptycol         */
-static const char *colors[] = {"#7345b2","#b7a2db","#8f6cc4","#5a2f99","#a884d8","#371b66","#371b66"};
+static const char *colors[] = {"#b7a2db","#7345b2","#8f6cc4","#5a2f99","#a884d8","#371b66","#371b66"};
 /* if this is set to true the inner border and outer borders colors will be swapped */
 static const bool inverted_colors = false;
 ///---Cursor---///
